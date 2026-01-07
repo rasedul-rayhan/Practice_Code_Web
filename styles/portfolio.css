@@ -16,6 +16,8 @@
 /* not shaared */
 header{
     background-color: #FFF8F3;
+    /* background-image: url("../media/developer.png");
+    back */
 }
 nav{
     padding-top: 50px;
@@ -37,6 +39,7 @@ nav{
     align-items: center;
     gap: 51px;
     font-size: 20px;
+    cursor: pointer;
 }
 .btn{
     padding: 18px 35px;
@@ -46,6 +49,7 @@ nav{
     border-radius: 5px;
     font-size: 20px;
     font-weight: bold;
+    cursor: pointer;
 }
 
 .banner{
@@ -53,6 +57,7 @@ nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: #FFF8F3;
 }
 .banner-contant h2{
     font-size: 45px;
@@ -72,31 +77,56 @@ nav{
     margin-bottom: 30px;
 }
 .btn-down-cnt{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+
 
 }
-.download-btn-container{
+.download-btn{
     display: flex;
     align-items: center;
     background-color: #FD6E0A;
     width: 210px;
     border-radius: 5px;
+    cursor: pointer;
 }
 
-.download-btn-container img{
+.download-btn img{
     width: 60px;
     height: 50px;
     color: #FFF8F3;
+    cursor: pointer;
 }
-.download-btn{
+.download-btn button{
     color: white;
     font-size: 20px;
     background-color: #FD6E0A;
     border: none;
+    cursor: pointer;
 }
 
+.cnt-btn-container{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    border: 1px solid #FD6E0A;
+    padding: 13px 50px;
+    background-color: #FFF8F3;
+    border-radius: 5px;
+    cursor: pointer;
 
-.banner-image{
-    width: 584px;
-    height: 676px;
+}
+.cnt-btn-container button{
+    font-size: 20px;
+    background-color: #FFF8F3;
+    color: #FD6E0A;
+    border: none;
+    cursor: pointer;
+}
+
+.banner-image img{
+    max-width: 584px;
+    vertical-align: middle;
 }
 
