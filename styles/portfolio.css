@@ -1,0 +1,102 @@
+
+/* shared styles */
+.open-sans-{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.yellow{
+    color: #FD6E0A;
+}
+
+/* not shaared */
+header{
+    background-color: #FFF8F3;
+}
+nav{
+    padding-top: 50px;
+    margin: 0 38px 0px 230px;
+    width: 71%;
+    max-width: 1140px;
+    display: flex;
+    justify-content:space-between;
+    
+}
+.logo h1{
+    font-size: 45px;
+    font-weight:900;
+}
+
+.menu{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 51px;
+    font-size: 20px;
+}
+.btn{
+    padding: 18px 35px;
+    background-color: #FD6E0A;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.banner{
+    padding: 46px 38px 0px 230px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.banner-contant h2{
+    font-size: 45px;
+    font-weight: 600;
+    color: #474747;
+    margin-bottom: 5px;
+}
+.banner-contant h1{
+    font-size: 85px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 20px;
+}
+.banner-contant p{
+    font-size: 18px;
+    color: #757575;
+    margin-bottom: 30px;
+}
+.btn-down-cnt{
+
+}
+.download-btn-container{
+    display: flex;
+    align-items: center;
+    background-color: #FD6E0A;
+    width: 210px;
+    border-radius: 5px;
+}
+
+.download-btn-container img{
+    width: 60px;
+    height: 50px;
+    color: #FFF8F3;
+}
+.download-btn{
+    color: white;
+    font-size: 20px;
+    background-color: #FD6E0A;
+    border: none;
+}
+
+
+.banner-image{
+    width: 584px;
+    height: 676px;
+}
+
