@@ -9,19 +9,27 @@
     padding: 0;
     box-sizing: border-box;
 }
+#head-main{
+    background: url("../media/developer.png"), url("../media/header_bg.png"),#FFF8F3;
+    background-repeat: no-repeat;
+    background-size:auto;
+    background-position: top left, bottom right;
+    
+}
+
 .yellow{
     color: #FD6E0A;
 }
 
 /* not shaared */
+
 header{
-    background-color: #FFF8F3;
-    /* background-image: url("../media/developer.png");
-    back */
+    /* background-color: #FFF8F3; */
+    padding-top: 50px;
 }
 nav{
-    padding-top: 50px;
-    margin: 0 38px 0px 230px;
+    
+    margin-left: 230px;
     width: 71%;
     max-width: 1140px;
     display: flex;
@@ -57,7 +65,8 @@ nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #FFF8F3;
+    /* background-color: #FFF8F3; */
+
 }
 .banner-contant h2{
     font-size: 45px;
